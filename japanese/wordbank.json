@@ -1,0 +1,2557 @@
+[
+  {
+    "kana": "たべる",
+    "kanji": "食べる",
+    "meaning": "먹다",
+    "example": "あさごはんをたべます。",
+    "example_ko": "아침밥을 먹습니다."
+  },
+  {
+    "kana": "のむ",
+    "kanji": "飲む",
+    "meaning": "마시다",
+    "example": "まいにちみずをのみます。",
+    "example_ko": "매일 물을 마십니다."
+  },
+  {
+    "kana": "みる",
+    "kanji": "見る",
+    "meaning": "보다",
+    "example": "あしたはえいがをみます。",
+    "example_ko": "내일은 영화를 봅니다."
+  },
+  {
+    "kana": "きく",
+    "kanji": "聞く",
+    "meaning": "듣다",
+    "example": "おんがくをききます。",
+    "example_ko": "음악을 듣습니다."
+  },
+  {
+    "kana": "はなす",
+    "kanji": "話す",
+    "meaning": "말하다",
+    "example": "にほんごではなします。",
+    "example_ko": "일본어로 말합니다."
+  },
+  {
+    "kana": "かく",
+    "kanji": "書く",
+    "meaning": "쓰다",
+    "example": "てがみをかきます。",
+    "example_ko": "편지를 씁니다."
+  },
+  {
+    "kana": "よむ",
+    "kanji": "読む",
+    "meaning": "읽다",
+    "example": "まいにちほんをよみます。",
+    "example_ko": "매일 책을 읽습니다."
+  },
+  {
+    "kana": "いく",
+    "kanji": "行く",
+    "meaning": "가다",
+    "example": "がっこうへいきます。",
+    "example_ko": "학교에 갑니다."
+  },
+  {
+    "kana": "くる",
+    "kanji": "来る",
+    "meaning": "오다",
+    "example": "ともだちがうちにきます。",
+    "example_ko": "친구가 우리 집에 옵니다."
+  },
+  {
+    "kana": "かえる",
+    "kanji": "帰る",
+    "meaning": "돌아가다",
+    "example": "ろくじにいえへかえります。",
+    "example_ko": "6시에 집에 돌아갑니다."
+  },
+  {
+    "kana": "する",
+    "kanji": "",
+    "meaning": "하다",
+    "example": "べんきょうをします。",
+    "example_ko": "공부를 합니다."
+  },
+  {
+    "kana": "ある",
+    "kanji": "",
+    "meaning": "있다 (사물)",
+    "example": "つくえのうえにほんがあります。",
+    "example_ko": "책상 위에 책이 있습니다."
+  },
+  {
+    "kana": "いる",
+    "kanji": "",
+    "meaning": "있다 (사람·동물)",
+    "example": "へやにねこがいます。",
+    "example_ko": "방에 고양이가 있습니다."
+  },
+  {
+    "kana": "ねる",
+    "kanji": "寝る",
+    "meaning": "자다",
+    "example": "よるじゅうじにねます。",
+    "example_ko": "밤 10시에 잡니다."
+  },
+  {
+    "kana": "おきる",
+    "kanji": "起きる",
+    "meaning": "일어나다",
+    "example": "あさろくじにおきます。",
+    "example_ko": "아침 6시에 일어납니다."
+  },
+  {
+    "kana": "おはよう",
+    "kanji": "",
+    "meaning": "좋은 아침 (아침 인사)",
+    "example": "せんせい、おはようございます。",
+    "example_ko": "선생님, 안녕하세요."
+  },
+  {
+    "kana": "こんにちは",
+    "kanji": "",
+    "meaning": "안녕하세요 (낮 인사)",
+    "example": "こんにちは、おげんきですか。",
+    "example_ko": "안녕하세요, 잘 지내세요?"
+  },
+  {
+    "kana": "こんばんは",
+    "kanji": "",
+    "meaning": "안녕하세요 (저녁 인사)",
+    "example": "こんばんは、おつかれさまです。",
+    "example_ko": "안녕하세요, 수고하셨어요."
+  },
+  {
+    "kana": "ありがとう",
+    "kanji": "",
+    "meaning": "고마워",
+    "example": "てつだってくれてありがとう。",
+    "example_ko": "도와줘서 고마워."
+  },
+  {
+    "kana": "すみません",
+    "kanji": "",
+    "meaning": "죄송합니다·실례합니다",
+    "example": "すみません、みずをください。",
+    "example_ko": "실례합니다, 물 주세요."
+  },
+  {
+    "kana": "いち",
+    "kanji": "一",
+    "meaning": "하나",
+    "example": "いちじにひるごはんをたべます。",
+    "example_ko": "1시에 점심을 먹습니다."
+  },
+  {
+    "kana": "に",
+    "kanji": "二",
+    "meaning": "둘",
+    "example": "にじにでかけます。",
+    "example_ko": "2시에 나갑니다."
+  },
+  {
+    "kana": "さん",
+    "kanji": "三",
+    "meaning": "셋",
+    "example": "さんにんでいきます。",
+    "example_ko": "세 명이서 갑니다."
+  },
+  {
+    "kana": "よん",
+    "kanji": "四",
+    "meaning": "넷",
+    "example": "ほんをよんさつかいます。",
+    "example_ko": "책을 네 권 삽니다."
+  },
+  {
+    "kana": "ご",
+    "kanji": "五",
+    "meaning": "다섯",
+    "example": "ごにんでいきます。",
+    "example_ko": "다섯 명이서 갑니다."
+  },
+  {
+    "kana": "ろく",
+    "kanji": "六",
+    "meaning": "여섯",
+    "example": "ろくじにいえをでます。",
+    "example_ko": "6시에 집을 나옵니다."
+  },
+  {
+    "kana": "なな",
+    "kanji": "七",
+    "meaning": "일곱",
+    "example": "りんごをななつかいました。",
+    "example_ko": "사과를 일곱 개 샀습니다."
+  },
+  {
+    "kana": "はち",
+    "kanji": "八",
+    "meaning": "여덟",
+    "example": "はちじにはじまります。",
+    "example_ko": "8시에 시작합니다."
+  },
+  {
+    "kana": "きゅう",
+    "kanji": "九",
+    "meaning": "아홉",
+    "example": "きゅうがつはすずしいです。",
+    "example_ko": "9월은 시원합니다."
+  },
+  {
+    "kana": "じゅう",
+    "kanji": "十",
+    "meaning": "열",
+    "example": "じゅうふんあるきます。",
+    "example_ko": "10분 걷습니다."
+  },
+  {
+    "kana": "じかん",
+    "kanji": "時間",
+    "meaning": "시간",
+    "example": "きょうはじかんがありません。",
+    "example_ko": "오늘은 시간이 없습니다."
+  },
+  {
+    "kana": "いま",
+    "kanji": "今",
+    "meaning": "지금",
+    "example": "いますぐいきます。",
+    "example_ko": "지금 바로 갑니다."
+  },
+  {
+    "kana": "あさ",
+    "kanji": "朝",
+    "meaning": "아침",
+    "example": "あさはよるよりすずしいです。",
+    "example_ko": "아침은 밤보다 시원합니다."
+  },
+  {
+    "kana": "よる",
+    "kanji": "夜",
+    "meaning": "밤",
+    "example": "よるははやくねます。",
+    "example_ko": "밤에는 일찍 잡니다."
+  },
+  {
+    "kana": "きょう",
+    "kanji": "今日",
+    "meaning": "오늘",
+    "example": "きょうはいいてんきですね。",
+    "example_ko": "오늘은 날씨가 좋네요."
+  },
+  {
+    "kana": "あした",
+    "kanji": "明日",
+    "meaning": "내일",
+    "example": "あしたはやすみです。",
+    "example_ko": "내일은 쉬는 날입니다."
+  },
+  {
+    "kana": "きのう",
+    "kanji": "昨日",
+    "meaning": "어제",
+    "example": "きのうはあめでした。",
+    "example_ko": "어제는 비가 왔습니다."
+  },
+  {
+    "kana": "ごぜん",
+    "kanji": "午前",
+    "meaning": "오전",
+    "example": "ごぜんくじにはじまります。",
+    "example_ko": "오전 9시에 시작합니다."
+  },
+  {
+    "kana": "ごご",
+    "kanji": "午後",
+    "meaning": "오후",
+    "example": "ごごさんじにいきます。",
+    "example_ko": "오후 3시에 갑니다."
+  },
+  {
+    "kana": "まいあさ",
+    "kanji": "毎朝",
+    "meaning": "매일 아침",
+    "example": "まいあさおちゃをのみます。",
+    "example_ko": "매일 아침 차를 마십니다."
+  },
+  {
+    "kana": "げつようび",
+    "kanji": "月曜日",
+    "meaning": "월요일",
+    "example": "げつようびにまたあいましょう。",
+    "example_ko": "월요일에 또 만나요."
+  },
+  {
+    "kana": "かようび",
+    "kanji": "火曜日",
+    "meaning": "화요일",
+    "example": "かようびはとてもいそがしいです。",
+    "example_ko": "화요일은 아주 바쁩니다."
+  },
+  {
+    "kana": "すいようび",
+    "kanji": "水曜日",
+    "meaning": "수요일",
+    "example": "すいようびはひまです。",
+    "example_ko": "수요일은 한가합니다."
+  },
+  {
+    "kana": "もくようび",
+    "kanji": "木曜日",
+    "meaning": "목요일",
+    "example": "もくようびにかいぎがあります。",
+    "example_ko": "목요일에 회의가 있습니다."
+  },
+  {
+    "kana": "きんようび",
+    "kanji": "金曜日",
+    "meaning": "금요일",
+    "example": "きんようびはたのしいです。",
+    "example_ko": "금요일은 즐겁습니다."
+  },
+  {
+    "kana": "どようび",
+    "kanji": "土曜日",
+    "meaning": "토요일",
+    "example": "どようびにそうじをします。",
+    "example_ko": "토요일에 청소를 합니다."
+  },
+  {
+    "kana": "にちようび",
+    "kanji": "日曜日",
+    "meaning": "일요일",
+    "example": "にちようびはひまです。",
+    "example_ko": "일요일은 한가합니다."
+  },
+  {
+    "kana": "しゅうまつ",
+    "kanji": "週末",
+    "meaning": "주말",
+    "example": "しゅうまつはなにをしますか。",
+    "example_ko": "주말에는 뭘 합니까?"
+  },
+  {
+    "kana": "なつやすみ",
+    "kanji": "夏休み",
+    "meaning": "여름방학",
+    "example": "なつやすみはうみへいきます。",
+    "example_ko": "여름방학에는 바다에 갑니다."
+  },
+  {
+    "kana": "たんじょうび",
+    "kanji": "誕生日",
+    "meaning": "생일",
+    "example": "たんじょうびはいつですか。",
+    "example_ko": "생일은 언제입니까?"
+  },
+  {
+    "kana": "かぞく",
+    "kanji": "家族",
+    "meaning": "가족",
+    "example": "かぞくはよにんです。",
+    "example_ko": "가족은 네 명입니다."
+  },
+  {
+    "kana": "ちち",
+    "kanji": "父",
+    "meaning": "아버지 (내 아버지)",
+    "example": "ちちはおさけをのみません。",
+    "example_ko": "아버지는 술을 안 드십니다."
+  },
+  {
+    "kana": "はは",
+    "kanji": "母",
+    "meaning": "어머니 (내 어머니)",
+    "example": "ははいちばんやさしいです。",
+    "example_ko": "어머니가 가장 다정합니다."
+  },
+  {
+    "kana": "あに",
+    "kanji": "兄",
+    "meaning": "형·오빠 (내 형)",
+    "example": "あにはとうきょうにいます。",
+    "example_ko": "형은 도쿄에 있습니다."
+  },
+  {
+    "kana": "あね",
+    "kanji": "姉",
+    "meaning": "누나·언니 (내 누나)",
+    "example": "あねはせんせいです。",
+    "example_ko": "누나는 선생님입니다."
+  },
+  {
+    "kana": "おとうと",
+    "kanji": "弟",
+    "meaning": "남동생",
+    "example": "おとうとはがくせいです。",
+    "example_ko": "남동생은 학생입니다."
+  },
+  {
+    "kana": "いもうと",
+    "kanji": "妹",
+    "meaning": "여동생",
+    "example": "いもうとはかわいいです。",
+    "example_ko": "여동생은 귀엽습니다."
+  },
+  {
+    "kana": "おっと",
+    "kanji": "夫",
+    "meaning": "남편",
+    "example": "おっとはやさしいです。",
+    "example_ko": "남편은 다정합니다."
+  },
+  {
+    "kana": "つま",
+    "kanji": "妻",
+    "meaning": "아내",
+    "example": "つまはおちゃがすきです。",
+    "example_ko": "아내는 차를 좋아합니다."
+  },
+  {
+    "kana": "こども",
+    "kanji": "子供",
+    "meaning": "아이",
+    "example": "こどもがこうえんであそびます。",
+    "example_ko": "아이가 공원에서 놉니다."
+  },
+  {
+    "kana": "ともだち",
+    "kanji": "友達",
+    "meaning": "친구",
+    "example": "ともだちとあそびます。",
+    "example_ko": "친구와 놉니다."
+  },
+  {
+    "kana": "せんせい",
+    "kanji": "先生",
+    "meaning": "선생님",
+    "example": "せんせいにしつもんします。",
+    "example_ko": "선생님께 질문합니다."
+  },
+  {
+    "kana": "がくせい",
+    "kanji": "学生",
+    "meaning": "학생",
+    "example": "わたしはがくせいです。",
+    "example_ko": "저는 학생입니다."
+  },
+  {
+    "kana": "ひと",
+    "kanji": "人",
+    "meaning": "사람",
+    "example": "あのひとはだれですか。",
+    "example_ko": "저 사람은 누구입니까?"
+  },
+  {
+    "kana": "なまえ",
+    "kanji": "名前",
+    "meaning": "이름",
+    "example": "おなまえはなんですか。",
+    "example_ko": "성함이 어떻게 되세요?"
+  },
+  {
+    "kana": "たべもの",
+    "kanji": "食べ物",
+    "meaning": "음식",
+    "example": "おいしいたべものがすきです。",
+    "example_ko": "맛있는 음식을 좋아합니다."
+  },
+  {
+    "kana": "ごはん",
+    "kanji": "ご飯",
+    "meaning": "밥",
+    "example": "ごはんをたくさんたべます。",
+    "example_ko": "밥을 많이 먹습니다."
+  },
+  {
+    "kana": "みそしる",
+    "kanji": "味噌汁",
+    "meaning": "된장국",
+    "example": "あさごはんにみそしるをのみます。",
+    "example_ko": "아침에 된장국을 마십니다."
+  },
+  {
+    "kana": "すし",
+    "kanji": "寿司",
+    "meaning": "초밥",
+    "example": "すしをたべにいきます。",
+    "example_ko": "초밥을 먹으러 갑니다."
+  },
+  {
+    "kana": "さかな",
+    "kanji": "魚",
+    "meaning": "생선",
+    "example": "さかながとてもおいしいです。",
+    "example_ko": "생선이 아주 맛있습니다."
+  },
+  {
+    "kana": "にく",
+    "kanji": "肉",
+    "meaning": "고기",
+    "example": "にくをよくたべます。",
+    "example_ko": "고기를 자주 먹습니다."
+  },
+  {
+    "kana": "たまご",
+    "kanji": "卵",
+    "meaning": "달걀",
+    "example": "まいにちたまごをたべます。",
+    "example_ko": "매일 달걀을 먹습니다."
+  },
+  {
+    "kana": "やさい",
+    "kanji": "野菜",
+    "meaning": "채소",
+    "example": "やさいをたくさんたべます。",
+    "example_ko": "채소를 많이 먹습니다."
+  },
+  {
+    "kana": "くだもの",
+    "kanji": "果物",
+    "meaning": "과일",
+    "example": "くだものはあまくておいしいです。",
+    "example_ko": "과일은 달콤하고 맛있습니다."
+  },
+  {
+    "kana": "とうふ",
+    "kanji": "豆腐",
+    "meaning": "두부",
+    "example": "とうふはやわらかいです。",
+    "example_ko": "두부는 부드럽습니다."
+  },
+  {
+    "kana": "みず",
+    "kanji": "水",
+    "meaning": "물",
+    "example": "つめたいみずをのみます。",
+    "example_ko": "찬물을 마십니다."
+  },
+  {
+    "kana": "おちゃ",
+    "kanji": "お茶",
+    "meaning": "차 (녹차)",
+    "example": "あついおちゃをどうぞ。",
+    "example_ko": "따뜻한 차 드세요."
+  },
+  {
+    "kana": "ぎゅうにゅう",
+    "kanji": "牛乳",
+    "meaning": "우유",
+    "example": "まいあさぎゅうにゅうをのみます。",
+    "example_ko": "매일 아침 우유를 마십니다."
+  },
+  {
+    "kana": "おさけ",
+    "kanji": "お酒",
+    "meaning": "술",
+    "example": "おさけはのみません。",
+    "example_ko": "술은 마시지 않습니다."
+  },
+  {
+    "kana": "こうちゃ",
+    "kanji": "紅茶",
+    "meaning": "홍차",
+    "example": "こうちゃをふたつください。",
+    "example_ko": "홍차 두 잔 주세요."
+  },
+  {
+    "kana": "りんご",
+    "kanji": "",
+    "meaning": "사과",
+    "example": "りんごをひとつかいました。",
+    "example_ko": "사과를 하나 샀습니다."
+  },
+  {
+    "kana": "みかん",
+    "kanji": "",
+    "meaning": "귤",
+    "example": "みかんをたくさんかいました。",
+    "example_ko": "귤을 많이 샀습니다."
+  },
+  {
+    "kana": "ぶどう",
+    "kanji": "",
+    "meaning": "포도",
+    "example": "ぶどうはとてもあまいです。",
+    "example_ko": "포도는 아주 달콤합니다."
+  },
+  {
+    "kana": "いちご",
+    "kanji": "",
+    "meaning": "딸기",
+    "example": "いちごのケーキがすきです。",
+    "example_ko": "딸기 케이크를 좋아합니다."
+  },
+  {
+    "kana": "もも",
+    "kanji": "桃",
+    "meaning": "복숭아",
+    "example": "ももはやわらかいです。",
+    "example_ko": "복숭아는 부드럽습니다."
+  },
+  {
+    "kana": "だいこん",
+    "kanji": "大根",
+    "meaning": "무",
+    "example": "だいこんをうすくきります。",
+    "example_ko": "무를 얇게 썹니다."
+  },
+  {
+    "kana": "にんじん",
+    "kanji": "人参",
+    "meaning": "당근",
+    "example": "にんじんがきらいです。",
+    "example_ko": "당근을 싫어합니다."
+  },
+  {
+    "kana": "たまねぎ",
+    "kanji": "玉葱",
+    "meaning": "양파",
+    "example": "たまねぎをきってください。",
+    "example_ko": "양파를 썰어 주세요."
+  },
+  {
+    "kana": "じゃがいも",
+    "kanji": "",
+    "meaning": "감자",
+    "example": "じゃがいもをゆでます。",
+    "example_ko": "감자를 삶습니다."
+  },
+  {
+    "kana": "きのこ",
+    "kanji": "茸",
+    "meaning": "버섯",
+    "example": "きのこをなべにいれます。",
+    "example_ko": "버섯을 냄비에 넣습니다."
+  },
+  {
+    "kana": "おいしい",
+    "kanji": "美味しい",
+    "meaning": "맛있다",
+    "example": "このりょうりはおいしいです。",
+    "example_ko": "이 요리는 맛있습니다."
+  },
+  {
+    "kana": "あまい",
+    "kanji": "甘い",
+    "meaning": "달다",
+    "example": "このくだものはあまいです。",
+    "example_ko": "이 과일은 달콤합니다."
+  },
+  {
+    "kana": "からい",
+    "kanji": "辛い",
+    "meaning": "맵다",
+    "example": "これはとてもからいです。",
+    "example_ko": "이것은 아주 맵습니다."
+  },
+  {
+    "kana": "うすい",
+    "kanji": "薄い",
+    "meaning": "싱겁다·묽다",
+    "example": "みそしるがうすいです。",
+    "example_ko": "된장국이 싱겁습니다."
+  },
+  {
+    "kana": "すっぱい",
+    "kanji": "酸っぱい",
+    "meaning": "시다",
+    "example": "うめぼしはすっぱいです。",
+    "example_ko": "우메보시는 시큼합니다."
+  },
+  {
+    "kana": "いえ",
+    "kanji": "家",
+    "meaning": "집",
+    "example": "いえでゆっくりやすみます。",
+    "example_ko": "집에서 푹 쉽니다."
+  },
+  {
+    "kana": "へや",
+    "kanji": "部屋",
+    "meaning": "방",
+    "example": "へやをそうじします。",
+    "example_ko": "방을 청소합니다."
+  },
+  {
+    "kana": "だいどころ",
+    "kanji": "台所",
+    "meaning": "부엌",
+    "example": "おかあさんはだいどころにいます。",
+    "example_ko": "어머니는 부엌에 계십니다."
+  },
+  {
+    "kana": "ふろ",
+    "kanji": "風呂",
+    "meaning": "목욕·욕실",
+    "example": "まいにちふろにはいります。",
+    "example_ko": "매일 목욕을 합니다."
+  },
+  {
+    "kana": "にわ",
+    "kanji": "庭",
+    "meaning": "정원·마당",
+    "example": "にわにきれいなはながさきます。",
+    "example_ko": "정원에 예쁜 꽃이 핍니다."
+  },
+  {
+    "kana": "つくえ",
+    "kanji": "机",
+    "meaning": "책상",
+    "example": "このつくえはおおきいです。",
+    "example_ko": "이 책상은 큽니다."
+  },
+  {
+    "kana": "いす",
+    "kanji": "椅子",
+    "meaning": "의자",
+    "example": "いすにすわってください。",
+    "example_ko": "의자에 앉아 주세요."
+  },
+  {
+    "kana": "ほんだな",
+    "kanji": "本棚",
+    "meaning": "책장",
+    "example": "ほんだなにほんをいれます。",
+    "example_ko": "책장에 책을 넣습니다."
+  },
+  {
+    "kana": "まど",
+    "kanji": "窓",
+    "meaning": "창문",
+    "example": "まどをあけてください。",
+    "example_ko": "창문을 열어 주세요."
+  },
+  {
+    "kana": "でんき",
+    "kanji": "電気",
+    "meaning": "전기·전등",
+    "example": "でんきをけしてください。",
+    "example_ko": "불을 꺼 주세요."
+  },
+  {
+    "kana": "れいぞうこ",
+    "kanji": "冷蔵庫",
+    "meaning": "냉장고",
+    "example": "れいぞうこにたまごがあります。",
+    "example_ko": "냉장고에 달걀이 있습니다."
+  },
+  {
+    "kana": "せんたくき",
+    "kanji": "洗濯機",
+    "meaning": "세탁기",
+    "example": "せんたくきをつかいます。",
+    "example_ko": "세탁기를 씁니다."
+  },
+  {
+    "kana": "そうじき",
+    "kanji": "掃除機",
+    "meaning": "청소기",
+    "example": "そうじきでへやをそうじします。",
+    "example_ko": "청소기로 방을 청소합니다."
+  },
+  {
+    "kana": "とけい",
+    "kanji": "時計",
+    "meaning": "시계",
+    "example": "とけいはかべのうえです。",
+    "example_ko": "시계는 벽 위에 있습니다."
+  },
+  {
+    "kana": "でんわ",
+    "kanji": "電話",
+    "meaning": "전화",
+    "example": "あとででんわします。",
+    "example_ko": "나중에 전화하겠습니다."
+  },
+  {
+    "kana": "さら",
+    "kanji": "皿",
+    "meaning": "접시",
+    "example": "あたらしいさらをかいました。",
+    "example_ko": "새 접시를 샀습니다."
+  },
+  {
+    "kana": "こっぷ",
+    "kanji": "コップ",
+    "meaning": "컵",
+    "example": "こっぷにみずをいれます。",
+    "example_ko": "컵에 물을 넣습니다."
+  },
+  {
+    "kana": "はし",
+    "kanji": "箸",
+    "meaning": "젓가락",
+    "example": "はしでごはんをたべます。",
+    "example_ko": "젓가락으로 밥을 먹습니다."
+  },
+  {
+    "kana": "なべ",
+    "kanji": "鍋",
+    "meaning": "냄비",
+    "example": "なべでスープをつくります。",
+    "example_ko": "냄비로 수프를 만듭니다."
+  },
+  {
+    "kana": "ふくろ",
+    "kanji": "袋",
+    "meaning": "봉지",
+    "example": "ふくろにくだものをいれます。",
+    "example_ko": "봉지에 과일을 넣습니다."
+  },
+  {
+    "kana": "がっこう",
+    "kanji": "学校",
+    "meaning": "학교",
+    "example": "がっこうはえきのまえです。",
+    "example_ko": "학교는 역 앞에 있습니다."
+  },
+  {
+    "kana": "きょうしつ",
+    "kanji": "教室",
+    "meaning": "교실",
+    "example": "きょうしつはしずかです。",
+    "example_ko": "교실은 조용합니다."
+  },
+  {
+    "kana": "くらす",
+    "kanji": "クラス",
+    "meaning": "반",
+    "example": "わたしのクラスはたのしいです。",
+    "example_ko": "제 반은 즐겁습니다."
+  },
+  {
+    "kana": "べんきょう",
+    "kanji": "勉強",
+    "meaning": "공부",
+    "example": "まいにちべんきょうします。",
+    "example_ko": "매일 공부합니다."
+  },
+  {
+    "kana": "しゅくだい",
+    "kanji": "宿題",
+    "meaning": "숙제",
+    "example": "きょうのしゅくだいをします。",
+    "example_ko": "오늘 숙제를 합니다."
+  },
+  {
+    "kana": "ほん",
+    "kanji": "本",
+    "meaning": "책",
+    "example": "このほんはおもしろいです。",
+    "example_ko": "이 책은 재미있습니다."
+  },
+  {
+    "kana": "えんぴつ",
+    "kanji": "鉛筆",
+    "meaning": "연필",
+    "example": "えんぴつでなまえをかきます。",
+    "example_ko": "연필로 이름을 씁니다."
+  },
+  {
+    "kana": "けしごむ",
+    "kanji": "消しゴム",
+    "meaning": "지우개",
+    "example": "けしごむでまちがいをけします。",
+    "example_ko": "지우개로 틀린 곳을 지웁니다."
+  },
+  {
+    "kana": "かみ",
+    "kanji": "紙",
+    "meaning": "종이",
+    "example": "かみがさんまいあります。",
+    "example_ko": "종이가 세 장 있습니다."
+  },
+  {
+    "kana": "てがみ",
+    "kanji": "手紙",
+    "meaning": "편지",
+    "example": "ともだちにてがみをかきます。",
+    "example_ko": "친구에게 편지를 씁니다."
+  },
+  {
+    "kana": "おわる",
+    "kanji": "終わる",
+    "meaning": "끝나다",
+    "example": "じゅぎょうがおわります。",
+    "example_ko": "수업이 끝납니다."
+  },
+  {
+    "kana": "はじまる",
+    "kanji": "始まる",
+    "meaning": "시작되다",
+    "example": "かいぎがはじまります。",
+    "example_ko": "회의가 시작됩니다."
+  },
+  {
+    "kana": "つかう",
+    "kanji": "使う",
+    "meaning": "사용하다",
+    "example": "これをつかってください。",
+    "example_ko": "이것을 사용해 주세요."
+  },
+  {
+    "kana": "つくる",
+    "kanji": "作る",
+    "meaning": "만들다",
+    "example": "ごはんをつくります。",
+    "example_ko": "밥을 만듭니다."
+  },
+  {
+    "kana": "あらう",
+    "kanji": "洗う",
+    "meaning": "씻다",
+    "example": "さらをよくあらいます。",
+    "example_ko": "접시를 깨끗이 씻습니다."
+  },
+  {
+    "kana": "あるく",
+    "kanji": "歩く",
+    "meaning": "걷다",
+    "example": "えきまであるきます。",
+    "example_ko": "역까지 걷습니다."
+  },
+  {
+    "kana": "はしる",
+    "kanji": "走る",
+    "meaning": "달리다",
+    "example": "こうえんをはしります。",
+    "example_ko": "공원을 달립니다."
+  },
+  {
+    "kana": "のる",
+    "kanji": "乗る",
+    "meaning": "타다",
+    "example": "でんしゃにのります。",
+    "example_ko": "전철을 탑니다."
+  },
+  {
+    "kana": "おりる",
+    "kanji": "降りる",
+    "meaning": "내리다",
+    "example": "つぎのえきででんしゃをおります。",
+    "example_ko": "다음 역에서 전철을 내립니다."
+  },
+  {
+    "kana": "まつ",
+    "kanji": "待つ",
+    "meaning": "기다리다",
+    "example": "えきでともだちをまちます。",
+    "example_ko": "역에서 친구를 기다립니다."
+  },
+  {
+    "kana": "おもう",
+    "kanji": "思う",
+    "meaning": "생각하다",
+    "example": "いいとおもいます。",
+    "example_ko": "좋다고 생각합니다."
+  },
+  {
+    "kana": "しる",
+    "kanji": "知る",
+    "meaning": "알다",
+    "example": "そのひとをしっていますか。",
+    "example_ko": "그 사람을 알고 있습니까?"
+  },
+  {
+    "kana": "わかる",
+    "kanji": "分かる",
+    "meaning": "알다·이해하다",
+    "example": "にほんごがわかります。",
+    "example_ko": "일본어를 이해합니다."
+  },
+  {
+    "kana": "おしえる",
+    "kanji": "教える",
+    "meaning": "가르치다",
+    "example": "えいごをおしえます。",
+    "example_ko": "영어를 가르칩니다."
+  },
+  {
+    "kana": "ならう",
+    "kanji": "習う",
+    "meaning": "배우다",
+    "example": "にほんごをならいます。",
+    "example_ko": "일본어를 배웁니다."
+  },
+  {
+    "kana": "かう",
+    "kanji": "買う",
+    "meaning": "사다",
+    "example": "スーパーでやさいをかいます。",
+    "example_ko": "슈퍼에서 채소를 삽니다."
+  },
+  {
+    "kana": "うる",
+    "kanji": "売る",
+    "meaning": "팔다",
+    "example": "ここでくだものをうっています。",
+    "example_ko": "여기서 과일을 팝니다."
+  },
+  {
+    "kana": "はらう",
+    "kanji": "払う",
+    "meaning": "지불하다",
+    "example": "カードではらいます。",
+    "example_ko": "카드로 지불합니다."
+  },
+  {
+    "kana": "かえす",
+    "kanji": "返す",
+    "meaning": "돌려주다",
+    "example": "ほんをあしたかえします。",
+    "example_ko": "책을 내일 돌려줍니다."
+  },
+  {
+    "kana": "かりる",
+    "kanji": "借りる",
+    "meaning": "빌리다",
+    "example": "としょかんでほんをかります。",
+    "example_ko": "도서관에서 책을 빌립니다."
+  },
+  {
+    "kana": "あける",
+    "kanji": "開ける",
+    "meaning": "열다",
+    "example": "あさはまどをあけます。",
+    "example_ko": "아침에는 창문을 엽니다."
+  },
+  {
+    "kana": "しめる",
+    "kanji": "閉める",
+    "meaning": "닫다",
+    "example": "ドアをしめてください。",
+    "example_ko": "문을 닫아 주세요."
+  },
+  {
+    "kana": "つける",
+    "kanji": "点ける",
+    "meaning": "켜다",
+    "example": "へやのでんきをつけます。",
+    "example_ko": "방의 불을 켭니다."
+  },
+  {
+    "kana": "けす",
+    "kanji": "消す",
+    "meaning": "끄다",
+    "example": "ねるまえにテレビをけします。",
+    "example_ko": "자기 전에 텔레비전을 끕니다."
+  },
+  {
+    "kana": "すわる",
+    "kanji": "座る",
+    "meaning": "앉다",
+    "example": "ここにすわってください。",
+    "example_ko": "여기에 앉아 주세요."
+  },
+  {
+    "kana": "すき",
+    "kanji": "好き",
+    "meaning": "좋아함",
+    "example": "わたしはおんがくがすきです。",
+    "example_ko": "저는 음악을 좋아합니다."
+  },
+  {
+    "kana": "きらい",
+    "kanji": "嫌い",
+    "meaning": "싫어함",
+    "example": "わたしはあめがきらいです。",
+    "example_ko": "저는 비를 싫어합니다."
+  },
+  {
+    "kana": "じょうず",
+    "kanji": "上手",
+    "meaning": "잘함",
+    "example": "かれはおよぎがじょうずです。",
+    "example_ko": "그는 수영을 잘합니다."
+  },
+  {
+    "kana": "へた",
+    "kanji": "下手",
+    "meaning": "서투름",
+    "example": "わたしはうたがへたです。",
+    "example_ko": "저는 노래를 잘 못합니다."
+  },
+  {
+    "kana": "ほしい",
+    "kanji": "欲しい",
+    "meaning": "갖고 싶다",
+    "example": "あたらしいほんがほしいです。",
+    "example_ko": "새 책을 갖고 싶습니다."
+  },
+  {
+    "kana": "おおきい",
+    "kanji": "大きい",
+    "meaning": "크다",
+    "example": "このいえはおおきいです。",
+    "example_ko": "이 집은 큽니다."
+  },
+  {
+    "kana": "ちいさい",
+    "kanji": "小さい",
+    "meaning": "작다",
+    "example": "ちいさいねこがいます。",
+    "example_ko": "작은 고양이가 있습니다."
+  },
+  {
+    "kana": "たかい",
+    "kanji": "高い",
+    "meaning": "높다·비싸다",
+    "example": "このやまはたかいです。",
+    "example_ko": "이 산은 높습니다."
+  },
+  {
+    "kana": "ひくい",
+    "kanji": "低い",
+    "meaning": "낮다",
+    "example": "このつくえはひくいです。",
+    "example_ko": "이 책상은 낮습니다."
+  },
+  {
+    "kana": "ながい",
+    "kanji": "長い",
+    "meaning": "길다",
+    "example": "このかわはながいです。",
+    "example_ko": "이 강은 깁니다."
+  },
+  {
+    "kana": "みじかい",
+    "kanji": "短い",
+    "meaning": "짧다",
+    "example": "このほんはみじかいです。",
+    "example_ko": "이 책은 짧습니다."
+  },
+  {
+    "kana": "あたらしい",
+    "kanji": "新しい",
+    "meaning": "새롭다",
+    "example": "あたらしいかばんをかいました。",
+    "example_ko": "새 가방을 샀습니다."
+  },
+  {
+    "kana": "ふるい",
+    "kanji": "古い",
+    "meaning": "낡다·오래되다",
+    "example": "このいえはふるいです。",
+    "example_ko": "이 집은 오래되었습니다."
+  },
+  {
+    "kana": "いい",
+    "kanji": "良い",
+    "meaning": "좋다",
+    "example": "とてもいいほんです。",
+    "example_ko": "아주 좋은 책입니다."
+  },
+  {
+    "kana": "わるい",
+    "kanji": "悪い",
+    "meaning": "나쁘다",
+    "example": "きょうはてんきがわるいです。",
+    "example_ko": "오늘은 날씨가 나쁩니다."
+  },
+  {
+    "kana": "うれしい",
+    "kanji": "嬉しい",
+    "meaning": "기쁘다",
+    "example": "あえてうれしいです。",
+    "example_ko": "만나서 기쁩니다."
+  },
+  {
+    "kana": "かなしい",
+    "kanji": "悲しい",
+    "meaning": "슬프다",
+    "example": "このえいがはかなしいです。",
+    "example_ko": "이 영화는 슬픕니다."
+  },
+  {
+    "kana": "たのしい",
+    "kanji": "楽しい",
+    "meaning": "즐겁다",
+    "example": "がっこうはたのしいです。",
+    "example_ko": "학교는 즐겁습니다."
+  },
+  {
+    "kana": "つまらない",
+    "kanji": "詰まらない",
+    "meaning": "지루하다·시시하다",
+    "example": "このほんはつまらないです。",
+    "example_ko": "이 책은 지루합니다."
+  },
+  {
+    "kana": "こわい",
+    "kanji": "怖い",
+    "meaning": "무섭다",
+    "example": "よるのやまはこわいです。",
+    "example_ko": "밤의 산은 무섭습니다."
+  },
+  {
+    "kana": "あつい",
+    "kanji": "暑い",
+    "meaning": "덥다",
+    "example": "きょうはとてもあついです。",
+    "example_ko": "오늘은 아주 덥습니다."
+  },
+  {
+    "kana": "さむい",
+    "kanji": "寒い",
+    "meaning": "춥다",
+    "example": "ふゆのあさはさむいです。",
+    "example_ko": "겨울 아침은 춥습니다."
+  },
+  {
+    "kana": "あたたかい",
+    "kanji": "暖かい",
+    "meaning": "따뜻하다",
+    "example": "はるはあたたかいです。",
+    "example_ko": "봄은 따뜻합니다."
+  },
+  {
+    "kana": "すずしい",
+    "kanji": "涼しい",
+    "meaning": "시원하다",
+    "example": "あきのよるはすずしいです。",
+    "example_ko": "가을 밤은 시원합니다."
+  },
+  {
+    "kana": "つめたい",
+    "kanji": "冷たい",
+    "meaning": "차갑다",
+    "example": "つめたいおみずをのみます。",
+    "example_ko": "찬물을 마십니다."
+  },
+  {
+    "kana": "きれい",
+    "kanji": "綺麗",
+    "meaning": "예쁘다·깨끗하다",
+    "example": "へやがきれいです。",
+    "example_ko": "방이 깨끗합니다."
+  },
+  {
+    "kana": "しずか",
+    "kanji": "静か",
+    "meaning": "조용함",
+    "example": "としょかんはしずかです。",
+    "example_ko": "도서관은 조용합니다."
+  },
+  {
+    "kana": "にぎやか",
+    "kanji": "賑やか",
+    "meaning": "번화함·떠들썩함",
+    "example": "このまちはにぎやかです。",
+    "example_ko": "이 마을은 번화합니다."
+  },
+  {
+    "kana": "ゆうめい",
+    "kanji": "有名",
+    "meaning": "유명함",
+    "example": "このみせはゆうめいです。",
+    "example_ko": "이 가게는 유명합니다."
+  },
+  {
+    "kana": "べんり",
+    "kanji": "便利",
+    "meaning": "편리함",
+    "example": "ちかてつはべんりです。",
+    "example_ko": "지하철은 편리합니다."
+  },
+  {
+    "kana": "かわいい",
+    "kanji": "可愛い",
+    "meaning": "귀엽다",
+    "example": "このねこはかわいいです。",
+    "example_ko": "이 고양이는 귀엽습니다."
+  },
+  {
+    "kana": "やさしい",
+    "kanji": "優しい",
+    "meaning": "다정하다",
+    "example": "あのひとはやさしいです。",
+    "example_ko": "저 사람은 다정합니다."
+  },
+  {
+    "kana": "むずかしい",
+    "kanji": "難しい",
+    "meaning": "어렵다",
+    "example": "にほんごはむずかしいです。",
+    "example_ko": "일본어는 어렵습니다."
+  },
+  {
+    "kana": "かんたん",
+    "kanji": "簡単",
+    "meaning": "간단함·쉬움",
+    "example": "このしゅくだいはかんたんです。",
+    "example_ko": "이 숙제는 간단합니다."
+  },
+  {
+    "kana": "おもしろい",
+    "kanji": "面白い",
+    "meaning": "재미있다",
+    "example": "このえいがはおもしろいです。",
+    "example_ko": "이 영화는 재미있습니다."
+  },
+  {
+    "kana": "まいにち",
+    "kanji": "毎日",
+    "meaning": "매일",
+    "example": "まいにちあさごはんをたべます。",
+    "example_ko": "매일 아침밥을 먹습니다."
+  },
+  {
+    "kana": "まいしゅう",
+    "kanji": "毎週",
+    "meaning": "매주",
+    "example": "まいしゅうテニスをします。",
+    "example_ko": "매주 테니스를 칩니다."
+  },
+  {
+    "kana": "まいつき",
+    "kanji": "毎月",
+    "meaning": "매달",
+    "example": "まいつきほんをかいます。",
+    "example_ko": "매달 책을 삽니다."
+  },
+  {
+    "kana": "まいねん",
+    "kanji": "毎年",
+    "meaning": "매년",
+    "example": "まいねんうみへいきます。",
+    "example_ko": "매년 바다에 갑니다."
+  },
+  {
+    "kana": "いつも",
+    "kanji": "",
+    "meaning": "항상",
+    "example": "いつもはやくおきます。",
+    "example_ko": "항상 일찍 일어납니다."
+  },
+  {
+    "kana": "よく",
+    "kanji": "",
+    "meaning": "자주·잘",
+    "example": "よくコーヒーをのみます。",
+    "example_ko": "커피를 자주 마십니다."
+  },
+  {
+    "kana": "ときどき",
+    "kanji": "時々",
+    "meaning": "때때로",
+    "example": "ときどきえいがをみます。",
+    "example_ko": "때때로 영화를 봅니다."
+  },
+  {
+    "kana": "たまに",
+    "kanji": "",
+    "meaning": "가끔",
+    "example": "たまにほんをよみます。",
+    "example_ko": "가끔 책을 읽습니다."
+  },
+  {
+    "kana": "まだ",
+    "kanji": "",
+    "meaning": "아직",
+    "example": "まだごはんをたべていません。",
+    "example_ko": "아직 밥을 먹지 않았습니다."
+  },
+  {
+    "kana": "もう",
+    "kanji": "",
+    "meaning": "벌써·이미",
+    "example": "もうしゅくだいをしました。",
+    "example_ko": "벌써 숙제를 했습니다."
+  },
+  {
+    "kana": "せんしゅう",
+    "kanji": "先週",
+    "meaning": "지난주",
+    "example": "せんしゅうはあめでした。",
+    "example_ko": "지난주에는 비가 왔습니다."
+  },
+  {
+    "kana": "らいしゅう",
+    "kanji": "来週",
+    "meaning": "다음 주",
+    "example": "らいしゅうあいましょう。",
+    "example_ko": "다음 주에 만납시다."
+  },
+  {
+    "kana": "こんしゅう",
+    "kanji": "今週",
+    "meaning": "이번 주",
+    "example": "こんしゅうはいそがしいです。",
+    "example_ko": "이번 주는 바쁩니다."
+  },
+  {
+    "kana": "せんげつ",
+    "kanji": "先月",
+    "meaning": "지난달",
+    "example": "せんげつはひまでした。",
+    "example_ko": "지난달은 한가했습니다."
+  },
+  {
+    "kana": "らいげつ",
+    "kanji": "来月",
+    "meaning": "다음 달",
+    "example": "らいげつにほんへいきます。",
+    "example_ko": "다음 달에 일본에 갑니다."
+  },
+  {
+    "kana": "えき",
+    "kanji": "駅",
+    "meaning": "역",
+    "example": "えきまであるいていきます。",
+    "example_ko": "역까지 걸어갑니다."
+  },
+  {
+    "kana": "みせ",
+    "kanji": "店",
+    "meaning": "가게",
+    "example": "このみせはやすいです。",
+    "example_ko": "이 가게는 쌉니다."
+  },
+  {
+    "kana": "ぎんこう",
+    "kanji": "銀行",
+    "meaning": "은행",
+    "example": "ぎんこうでおかねをおろします。",
+    "example_ko": "은행에서 돈을 찾습니다."
+  },
+  {
+    "kana": "びょういん",
+    "kanji": "病院",
+    "meaning": "병원",
+    "example": "びょういんへいきます。",
+    "example_ko": "병원에 갑니다."
+  },
+  {
+    "kana": "こうえん",
+    "kanji": "公園",
+    "meaning": "공원",
+    "example": "こうえんをさんぽします。",
+    "example_ko": "공원을 산책합니다."
+  },
+  {
+    "kana": "としょかん",
+    "kanji": "図書館",
+    "meaning": "도서관",
+    "example": "としょかんでべんきょうします。",
+    "example_ko": "도서관에서 공부합니다."
+  },
+  {
+    "kana": "ゆうびんきょく",
+    "kanji": "郵便局",
+    "meaning": "우체국",
+    "example": "ゆうびんきょくはどこですか。",
+    "example_ko": "우체국은 어디입니까?"
+  },
+  {
+    "kana": "たいしかん",
+    "kanji": "大使館",
+    "meaning": "대사관",
+    "example": "たいしかんはとおいです。",
+    "example_ko": "대사관은 멉니다."
+  },
+  {
+    "kana": "くうこう",
+    "kanji": "空港",
+    "meaning": "공항",
+    "example": "くうこうまでタクシーでいきます。",
+    "example_ko": "공항까지 택시로 갑니다."
+  },
+  {
+    "kana": "かいしゃ",
+    "kanji": "会社",
+    "meaning": "회사",
+    "example": "ちちはかいしゃへいきます。",
+    "example_ko": "아버지는 회사에 갑니다."
+  },
+  {
+    "kana": "うち",
+    "kanji": "",
+    "meaning": "우리 집",
+    "example": "うちにかえります。",
+    "example_ko": "집에 돌아갑니다."
+  },
+  {
+    "kana": "まち",
+    "kanji": "町",
+    "meaning": "마을·거리",
+    "example": "このまちはきれいです。",
+    "example_ko": "이 마을은 깨끗합니다."
+  },
+  {
+    "kana": "みち",
+    "kanji": "道",
+    "meaning": "길",
+    "example": "このみちをまっすぐいきます。",
+    "example_ko": "이 길을 곧장 갑니다."
+  },
+  {
+    "kana": "いけ",
+    "kanji": "池",
+    "meaning": "연못",
+    "example": "いけにさかながいます。",
+    "example_ko": "연못에 물고기가 있습니다."
+  },
+  {
+    "kana": "かわ",
+    "kanji": "川",
+    "meaning": "강",
+    "example": "かわのみずはきれいです。",
+    "example_ko": "강물은 맑습니다."
+  },
+  {
+    "kana": "でんしゃ",
+    "kanji": "電車",
+    "meaning": "전철",
+    "example": "でんしゃでかいしゃへいきます。",
+    "example_ko": "전철로 회사에 갑니다."
+  },
+  {
+    "kana": "ちかてつ",
+    "kanji": "地下鉄",
+    "meaning": "지하철",
+    "example": "ちかてつははやいです。",
+    "example_ko": "지하철은 빠릅니다."
+  },
+  {
+    "kana": "じてんしゃ",
+    "kanji": "自転車",
+    "meaning": "자전거",
+    "example": "じてんしゃでえきへいきます。",
+    "example_ko": "자전거로 역에 갑니다."
+  },
+  {
+    "kana": "くるま",
+    "kanji": "車",
+    "meaning": "자동차",
+    "example": "くるまでこうえんへいきます。",
+    "example_ko": "차로 공원에 갑니다."
+  },
+  {
+    "kana": "ひこうき",
+    "kanji": "飛行機",
+    "meaning": "비행기",
+    "example": "ひこうきははやいです。",
+    "example_ko": "비행기는 빠릅니다."
+  },
+  {
+    "kana": "きっぷ",
+    "kanji": "切符",
+    "meaning": "표·승차권",
+    "example": "きっぷをにまいかいます。",
+    "example_ko": "표를 두 장 삽니다."
+  },
+  {
+    "kana": "のりば",
+    "kanji": "乗り場",
+    "meaning": "타는 곳",
+    "example": "のりばはどこですか。",
+    "example_ko": "타는 곳은 어디입니까?"
+  },
+  {
+    "kana": "まどぎわ",
+    "kanji": "窓側",
+    "meaning": "창가",
+    "example": "まどぎわのせきがいいです。",
+    "example_ko": "창가 자리가 좋습니다."
+  },
+  {
+    "kana": "つぎ",
+    "kanji": "次",
+    "meaning": "다음",
+    "example": "つぎのかいぎはあしたです。",
+    "example_ko": "다음 회의는 내일입니다."
+  },
+  {
+    "kana": "りょこう",
+    "kanji": "旅行",
+    "meaning": "여행",
+    "example": "かぞくでりょこうします。",
+    "example_ko": "가족과 여행합니다."
+  },
+  {
+    "kana": "てんき",
+    "kanji": "天気",
+    "meaning": "날씨",
+    "example": "あしたのてんきはどうですか。",
+    "example_ko": "내일 날씨는 어떻습니까?"
+  },
+  {
+    "kana": "あめ",
+    "kanji": "雨",
+    "meaning": "비",
+    "example": "きょうはあめがふります。",
+    "example_ko": "오늘은 비가 내립니다."
+  },
+  {
+    "kana": "ゆき",
+    "kanji": "雪",
+    "meaning": "눈",
+    "example": "ゆきがたくさんふりました。",
+    "example_ko": "눈이 많이 내렸습니다."
+  },
+  {
+    "kana": "かぜ",
+    "kanji": "風",
+    "meaning": "바람",
+    "example": "きょうはかぜがつよいです。",
+    "example_ko": "오늘은 바람이 강합니다."
+  },
+  {
+    "kana": "はれ",
+    "kanji": "晴れ",
+    "meaning": "맑음",
+    "example": "あしたははれです。",
+    "example_ko": "내일은 맑습니다."
+  },
+  {
+    "kana": "くもり",
+    "kanji": "曇り",
+    "meaning": "흐림",
+    "example": "きょうはくもりです。",
+    "example_ko": "오늘은 흐립니다."
+  },
+  {
+    "kana": "きおん",
+    "kanji": "気温",
+    "meaning": "기온",
+    "example": "きおんがさがりました。",
+    "example_ko": "기온이 내려갔습니다."
+  },
+  {
+    "kana": "そら",
+    "kanji": "空",
+    "meaning": "하늘",
+    "example": "そらがあおくてきれいです。",
+    "example_ko": "하늘이 파랗고 예쁩니다."
+  },
+  {
+    "kana": "たいよう",
+    "kanji": "太陽",
+    "meaning": "태양·해",
+    "example": "たいようがまぶしいです。",
+    "example_ko": "해가 눈부십니다."
+  },
+  {
+    "kana": "つき",
+    "kanji": "月",
+    "meaning": "달",
+    "example": "よるのつきがきれいです。",
+    "example_ko": "밤의 달이 아름답습니다."
+  },
+  {
+    "kana": "やま",
+    "kanji": "山",
+    "meaning": "산",
+    "example": "やまのうえはさむいです。",
+    "example_ko": "산 위는 춥습니다."
+  },
+  {
+    "kana": "うみ",
+    "kanji": "海",
+    "meaning": "바다",
+    "example": "なつはうみへいきます。",
+    "example_ko": "여름에는 바다에 갑니다."
+  },
+  {
+    "kana": "はな",
+    "kanji": "花",
+    "meaning": "꽃",
+    "example": "はながとてもきれいです。",
+    "example_ko": "꽃이 아주 예쁩니다."
+  },
+  {
+    "kana": "き",
+    "kanji": "木",
+    "meaning": "나무",
+    "example": "このきはとてもたかいです。",
+    "example_ko": "이 나무는 아주 높습니다."
+  },
+  {
+    "kana": "くさ",
+    "kanji": "草",
+    "meaning": "풀",
+    "example": "にわのくさをかりました。",
+    "example_ko": "정원의 풀을 깎았습니다."
+  },
+  {
+    "kana": "ねこ",
+    "kanji": "猫",
+    "meaning": "고양이",
+    "example": "ねこがまどでねています。",
+    "example_ko": "고양이가 창가에서 자고 있습니다."
+  },
+  {
+    "kana": "いぬ",
+    "kanji": "犬",
+    "meaning": "개",
+    "example": "いぬといっしょにさんぽします。",
+    "example_ko": "개와 함께 산책합니다."
+  },
+  {
+    "kana": "とり",
+    "kanji": "鳥",
+    "meaning": "새",
+    "example": "とりがそらをとびます。",
+    "example_ko": "새가 하늘을 납니다."
+  },
+  {
+    "kana": "うし",
+    "kanji": "牛",
+    "meaning": "소",
+    "example": "うしがくさをたべています。",
+    "example_ko": "소가 풀을 먹고 있습니다."
+  },
+  {
+    "kana": "うま",
+    "kanji": "馬",
+    "meaning": "말",
+    "example": "うまははやくはしります。",
+    "example_ko": "말은 빠르게 달립니다."
+  },
+  {
+    "kana": "ぶた",
+    "kanji": "豚",
+    "meaning": "돼지",
+    "example": "ぶたがにわにいます。",
+    "example_ko": "돼지가 마당에 있습니다."
+  },
+  {
+    "kana": "ひつじ",
+    "kanji": "羊",
+    "meaning": "양",
+    "example": "ひつじがくさをたべます。",
+    "example_ko": "양이 풀을 먹습니다."
+  },
+  {
+    "kana": "くま",
+    "kanji": "熊",
+    "meaning": "곰",
+    "example": "もりにくまがいます。",
+    "example_ko": "숲에 곰이 있습니다."
+  },
+  {
+    "kana": "うさぎ",
+    "kanji": "",
+    "meaning": "토끼",
+    "example": "しろいうさぎがかわいいです。",
+    "example_ko": "하얀 토끼가 귀엽습니다."
+  },
+  {
+    "kana": "ぞう",
+    "kanji": "象",
+    "meaning": "코끼리",
+    "example": "ぞうはおおきいです。",
+    "example_ko": "코끼리는 큽니다."
+  },
+  {
+    "kana": "あたま",
+    "kanji": "頭",
+    "meaning": "머리",
+    "example": "あたまがいたいです。",
+    "example_ko": "머리가 아픕니다."
+  },
+  {
+    "kana": "め",
+    "kanji": "目",
+    "meaning": "눈",
+    "example": "めがとてもつかれました。",
+    "example_ko": "눈이 아주 피곤합니다."
+  },
+  {
+    "kana": "みみ",
+    "kanji": "耳",
+    "meaning": "귀",
+    "example": "みみがよくきこえません。",
+    "example_ko": "귀가 잘 들리지 않습니다."
+  },
+  {
+    "kana": "ゆび",
+    "kanji": "指",
+    "meaning": "손가락",
+    "example": "ゆびをけがしました。",
+    "example_ko": "손가락을 다쳤습니다."
+  },
+  {
+    "kana": "くち",
+    "kanji": "口",
+    "meaning": "입",
+    "example": "くちをあけてください。",
+    "example_ko": "입을 벌려 주세요."
+  },
+  {
+    "kana": "て",
+    "kanji": "手",
+    "meaning": "손",
+    "example": "てをきれいにあらいます。",
+    "example_ko": "손을 깨끗이 씻습니다."
+  },
+  {
+    "kana": "あし",
+    "kanji": "足",
+    "meaning": "발·다리",
+    "example": "あしがつかれました。",
+    "example_ko": "다리가 피곤합니다."
+  },
+  {
+    "kana": "からだ",
+    "kanji": "体",
+    "meaning": "몸",
+    "example": "からだをうごかします。",
+    "example_ko": "몸을 움직입니다."
+  },
+  {
+    "kana": "こえ",
+    "kanji": "声",
+    "meaning": "목소리",
+    "example": "こえがおおきいですね。",
+    "example_ko": "목소리가 크시네요."
+  },
+  {
+    "kana": "かお",
+    "kanji": "顔",
+    "meaning": "얼굴",
+    "example": "かおをみてください。",
+    "example_ko": "얼굴을 봐 주세요."
+  },
+  {
+    "kana": "びょうき",
+    "kanji": "病気",
+    "meaning": "병",
+    "example": "びょうきになりました。",
+    "example_ko": "병에 걸렸습니다."
+  },
+  {
+    "kana": "くすり",
+    "kanji": "薬",
+    "meaning": "약",
+    "example": "くすりをのみました。",
+    "example_ko": "약을 먹었습니다."
+  },
+  {
+    "kana": "ねつ",
+    "kanji": "熱",
+    "meaning": "열",
+    "example": "きょうはねつがあります。",
+    "example_ko": "오늘은 열이 있습니다."
+  },
+  {
+    "kana": "げんき",
+    "kanji": "元気",
+    "meaning": "건강함·기운",
+    "example": "とてもげんきですね。",
+    "example_ko": "아주 건강하시네요."
+  },
+  {
+    "kana": "やすみ",
+    "kanji": "休み",
+    "meaning": "휴일·휴식",
+    "example": "こんしゅうのやすみはいつですか。",
+    "example_ko": "이번 주 휴일은 언제입니까?"
+  },
+  {
+    "kana": "ふく",
+    "kanji": "服",
+    "meaning": "옷",
+    "example": "あたらしいふくをかいます。",
+    "example_ko": "새 옷을 삽니다."
+  },
+  {
+    "kana": "うわぎ",
+    "kanji": "上着",
+    "meaning": "겉옷",
+    "example": "さむいのでうわぎをきます。",
+    "example_ko": "추워서 겉옷을 입습니다."
+  },
+  {
+    "kana": "ぼうし",
+    "kanji": "帽子",
+    "meaning": "모자",
+    "example": "ぼうしをかぶります。",
+    "example_ko": "모자를 씁니다."
+  },
+  {
+    "kana": "くつ",
+    "kanji": "靴",
+    "meaning": "신발",
+    "example": "あたらしいくつをはきます。",
+    "example_ko": "새 신발을 신습니다."
+  },
+  {
+    "kana": "かばん",
+    "kanji": "",
+    "meaning": "가방",
+    "example": "あたらしいかばんはかるいです。",
+    "example_ko": "새 가방은 가볍습니다."
+  },
+  {
+    "kana": "いろ",
+    "kanji": "色",
+    "meaning": "색",
+    "example": "すきないろはなんですか。",
+    "example_ko": "좋아하는 색은 무엇입니까?"
+  },
+  {
+    "kana": "あか",
+    "kanji": "赤",
+    "meaning": "빨강",
+    "example": "あかはあかるいいろです。",
+    "example_ko": "빨강은 밝은 색입니다."
+  },
+  {
+    "kana": "あお",
+    "kanji": "青",
+    "meaning": "파랑",
+    "example": "あおのペンがほしいです。",
+    "example_ko": "파란 펜을 갖고 싶습니다."
+  },
+  {
+    "kana": "おんがく",
+    "kanji": "音楽",
+    "meaning": "음악",
+    "example": "まいにちおんがくをききます。",
+    "example_ko": "매일 음악을 듣습니다."
+  },
+  {
+    "kana": "え",
+    "kanji": "絵",
+    "meaning": "그림",
+    "example": "えをかくのがすきです。",
+    "example_ko": "그림 그리기를 좋아합니다."
+  },
+  {
+    "kana": "しゃしん",
+    "kanji": "写真",
+    "meaning": "사진",
+    "example": "しゃしんをたくさんとりました。",
+    "example_ko": "사진을 많이 찍었습니다."
+  },
+  {
+    "kana": "りょうり",
+    "kanji": "料理",
+    "meaning": "요리",
+    "example": "ははのりょうりはおいしいです。",
+    "example_ko": "어머니 요리는 맛있습니다."
+  },
+  {
+    "kana": "うた",
+    "kanji": "歌",
+    "meaning": "노래",
+    "example": "にほんのうたをききます。",
+    "example_ko": "일본 노래를 듣습니다."
+  },
+  {
+    "kana": "えいが",
+    "kanji": "映画",
+    "meaning": "영화",
+    "example": "しゅうまつはえいがをみます。",
+    "example_ko": "주말에는 영화를 봅니다."
+  },
+  {
+    "kana": "うんどう",
+    "kanji": "運動",
+    "meaning": "운동",
+    "example": "まいにちうんどうします。",
+    "example_ko": "매일 운동합니다."
+  },
+  {
+    "kana": "さんぽ",
+    "kanji": "散歩",
+    "meaning": "산책",
+    "example": "あさのさんぽがすきです。",
+    "example_ko": "아침 산책을 좋아합니다."
+  },
+  {
+    "kana": "つり",
+    "kanji": "釣り",
+    "meaning": "낚시",
+    "example": "しゅうまつにつりにいきます。",
+    "example_ko": "주말에 낚시하러 갑니다."
+  },
+  {
+    "kana": "はなみ",
+    "kanji": "花見",
+    "meaning": "꽃구경",
+    "example": "はるにはなみにいきます。",
+    "example_ko": "봄에는 꽃구경을 갑니다."
+  },
+  {
+    "kana": "おまつり",
+    "kanji": "お祭り",
+    "meaning": "축제",
+    "example": "なつはおまつりがあります。",
+    "example_ko": "여름에는 축제가 있습니다."
+  },
+  {
+    "kana": "おみやげ",
+    "kanji": "お土産",
+    "meaning": "기념품·선물",
+    "example": "おみやげをかいました。",
+    "example_ko": "기념품을 샀습니다."
+  },
+  {
+    "kana": "なんじ",
+    "kanji": "何時",
+    "meaning": "몇 시",
+    "example": "いまなんじですか。",
+    "example_ko": "지금 몇 시입니까?"
+  },
+  {
+    "kana": "はん",
+    "kanji": "半",
+    "meaning": "반 (30분)",
+    "example": "しちじはんにあいましょう。",
+    "example_ko": "7시 반에 만납시다."
+  },
+  {
+    "kana": "ふん",
+    "kanji": "分",
+    "meaning": "분",
+    "example": "さんぷんまってください。",
+    "example_ko": "3분만 기다려 주세요."
+  },
+  {
+    "kana": "あさって",
+    "kanji": "明後日",
+    "meaning": "모레",
+    "example": "あさってはやすみです。",
+    "example_ko": "모레는 쉬는 날입니다."
+  },
+  {
+    "kana": "あと",
+    "kanji": "後",
+    "meaning": "뒤·후",
+    "example": "ごはんのあとでさんぽします。",
+    "example_ko": "밥을 먹은 뒤에 산책합니다."
+  },
+  {
+    "kana": "うえ",
+    "kanji": "上",
+    "meaning": "위",
+    "example": "やまのうえにゆきがあります。",
+    "example_ko": "산 위에 눈이 있습니다."
+  },
+  {
+    "kana": "した",
+    "kanji": "下",
+    "meaning": "아래",
+    "example": "いすのしたにねこがいます。",
+    "example_ko": "의자 아래에 고양이가 있습니다."
+  },
+  {
+    "kana": "まえ",
+    "kanji": "前",
+    "meaning": "앞",
+    "example": "えきのまえでまちます。",
+    "example_ko": "역 앞에서 기다립니다."
+  },
+  {
+    "kana": "うしろ",
+    "kanji": "後ろ",
+    "meaning": "뒤",
+    "example": "えきのうしろにあります。",
+    "example_ko": "역 뒤에 있습니다."
+  },
+  {
+    "kana": "なか",
+    "kanji": "中",
+    "meaning": "안",
+    "example": "かばんのなかにほんがあります。",
+    "example_ko": "가방 안에 책이 있습니다."
+  },
+  {
+    "kana": "となり",
+    "kanji": "隣",
+    "meaning": "옆",
+    "example": "ぎんこうはえきのとなりです。",
+    "example_ko": "은행은 역 옆입니다."
+  },
+  {
+    "kana": "ちかく",
+    "kanji": "近く",
+    "meaning": "근처",
+    "example": "いえはえきのちかくです。",
+    "example_ko": "집은 역 근처입니다."
+  },
+  {
+    "kana": "とおい",
+    "kanji": "遠い",
+    "meaning": "멀다",
+    "example": "えきはとてもとおいです。",
+    "example_ko": "역은 아주 멉니다."
+  },
+  {
+    "kana": "ちかい",
+    "kanji": "近い",
+    "meaning": "가깝다",
+    "example": "がっこうはとてもちかいです。",
+    "example_ko": "학교는 아주 가깝습니다."
+  },
+  {
+    "kana": "どこ",
+    "kanji": "",
+    "meaning": "어디",
+    "example": "トイレはどこですか。",
+    "example_ko": "화장실은 어디입니까?"
+  },
+  {
+    "kana": "みぎ",
+    "kanji": "右",
+    "meaning": "오른쪽",
+    "example": "みぎにまがってください。",
+    "example_ko": "오른쪽으로 돌아 주세요."
+  },
+  {
+    "kana": "ひだり",
+    "kanji": "左",
+    "meaning": "왼쪽",
+    "example": "ひだりにまがります。",
+    "example_ko": "왼쪽으로 돕니다."
+  },
+  {
+    "kana": "まっすぐ",
+    "kanji": "",
+    "meaning": "곧장",
+    "example": "まっすぐいってください。",
+    "example_ko": "곧장 가 주세요."
+  },
+  {
+    "kana": "そと",
+    "kanji": "外",
+    "meaning": "밖",
+    "example": "きょうはそとがさむいです。",
+    "example_ko": "오늘은 밖이 춥습니다."
+  },
+  {
+    "kana": "ちず",
+    "kanji": "地図",
+    "meaning": "지도",
+    "example": "ちずをみてあるきます。",
+    "example_ko": "지도를 보고 걷습니다."
+  },
+  {
+    "kana": "かいもの",
+    "kanji": "買い物",
+    "meaning": "쇼핑",
+    "example": "しゅうまつにかいものします。",
+    "example_ko": "주말에 쇼핑합니다."
+  },
+  {
+    "kana": "ねだん",
+    "kanji": "値段",
+    "meaning": "가격",
+    "example": "ねだんがたかいですね。",
+    "example_ko": "가격이 비싸네요."
+  },
+  {
+    "kana": "おかね",
+    "kanji": "お金",
+    "meaning": "돈",
+    "example": "おかねがたりません。",
+    "example_ko": "돈이 부족합니다."
+  },
+  {
+    "kana": "おつり",
+    "kanji": "お釣り",
+    "meaning": "거스름돈",
+    "example": "おつりをください。",
+    "example_ko": "거스름돈 주세요."
+  },
+  {
+    "kana": "のみもの",
+    "kanji": "飲み物",
+    "meaning": "마실 것·음료",
+    "example": "のみものをかいました。",
+    "example_ko": "마실 것을 샀습니다."
+  },
+  {
+    "kana": "あさごはん",
+    "kanji": "朝ご飯",
+    "meaning": "아침밥",
+    "example": "あさごはんはパンです。",
+    "example_ko": "아침밥은 빵입니다."
+  },
+  {
+    "kana": "ひるごはん",
+    "kanji": "昼ご飯",
+    "meaning": "점심",
+    "example": "ひるごはんはなにをたべますか。",
+    "example_ko": "점심은 뭘 먹습니까?"
+  },
+  {
+    "kana": "ばんごはん",
+    "kanji": "晩ご飯",
+    "meaning": "저녁밥",
+    "example": "ばんごはんはうちでたべます。",
+    "example_ko": "저녁밥은 집에서 먹습니다."
+  },
+  {
+    "kana": "おやつ",
+    "kanji": "",
+    "meaning": "간식",
+    "example": "おやつにくだものをたべます。",
+    "example_ko": "간식으로 과일을 먹습니다."
+  },
+  {
+    "kana": "しょくじ",
+    "kanji": "食事",
+    "meaning": "식사",
+    "example": "いっしょにしょくじをしましょう。",
+    "example_ko": "같이 식사합시다."
+  },
+  {
+    "kana": "おかあさん",
+    "kanji": "お母さん",
+    "meaning": "어머니 (호칭)",
+    "example": "おかあさんはおげんきですか。",
+    "example_ko": "어머니는 잘 지내세요?"
+  },
+  {
+    "kana": "おとうさん",
+    "kanji": "お父さん",
+    "meaning": "아버지 (호칭)",
+    "example": "おとうさんはどこですか。",
+    "example_ko": "아버지는 어디 계세요?"
+  },
+  {
+    "kana": "おにいさん",
+    "kanji": "お兄さん",
+    "meaning": "형·오빠 (호칭)",
+    "example": "おにいさんはだいがくせいです。",
+    "example_ko": "형은 대학생입니다."
+  },
+  {
+    "kana": "おねえさん",
+    "kanji": "お姉さん",
+    "meaning": "누나·언니 (호칭)",
+    "example": "おねえさんはうたがじょうずです。",
+    "example_ko": "누나는 노래를 잘합니다."
+  },
+  {
+    "kana": "おじいさん",
+    "kanji": "お祖父さん",
+    "meaning": "할아버지",
+    "example": "おじいさんはげんきです。",
+    "example_ko": "할아버지는 건강하십니다."
+  },
+  {
+    "kana": "おばあさん",
+    "kanji": "お祖母さん",
+    "meaning": "할머니",
+    "example": "おばあさんはやさしいです。",
+    "example_ko": "할머니는 다정하십니다."
+  },
+  {
+    "kana": "いとこ",
+    "kanji": "従兄弟",
+    "meaning": "사촌",
+    "example": "いとことあそびました。",
+    "example_ko": "사촌과 놀았습니다."
+  },
+  {
+    "kana": "おじ",
+    "kanji": "叔父",
+    "meaning": "삼촌·아저씨",
+    "example": "おじはいなかにいます。",
+    "example_ko": "삼촌은 시골에 있습니다."
+  },
+  {
+    "kana": "おば",
+    "kanji": "叔母",
+    "meaning": "고모·이모",
+    "example": "おばはりょうりがじょうずです。",
+    "example_ko": "이모는 요리를 잘합니다."
+  },
+  {
+    "kana": "きょうだい",
+    "kanji": "兄弟",
+    "meaning": "형제·남매",
+    "example": "きょうだいはふたりです。",
+    "example_ko": "형제는 둘입니다."
+  },
+  {
+    "kana": "かいしゃいん",
+    "kanji": "会社員",
+    "meaning": "회사원",
+    "example": "ちちはかいしゃいんです。",
+    "example_ko": "아버지는 회사원입니다."
+  },
+  {
+    "kana": "いしゃ",
+    "kanji": "医者",
+    "meaning": "의사",
+    "example": "いしゃになりたいです。",
+    "example_ko": "의사가 되고 싶습니다."
+  },
+  {
+    "kana": "てんいん",
+    "kanji": "店員",
+    "meaning": "점원",
+    "example": "てんいんをよびました。",
+    "example_ko": "점원을 불렀습니다."
+  },
+  {
+    "kana": "うんてんしゅ",
+    "kanji": "運転手",
+    "meaning": "운전기사",
+    "example": "うんてんしゅはしんせつです。",
+    "example_ko": "운전기사는 친절합니다."
+  },
+  {
+    "kana": "りゅうがくせい",
+    "kanji": "留学生",
+    "meaning": "유학생",
+    "example": "わたしはりゅうがくせいです。",
+    "example_ko": "저는 유학생입니다."
+  },
+  {
+    "kana": "しんせつ",
+    "kanji": "親切",
+    "meaning": "친절함",
+    "example": "このひとはしんせつです。",
+    "example_ko": "이 사람은 친절합니다."
+  },
+  {
+    "kana": "まじめ",
+    "kanji": "真面目",
+    "meaning": "성실함",
+    "example": "かれはとてもまじめです。",
+    "example_ko": "그는 아주 성실합니다."
+  },
+  {
+    "kana": "あかるい",
+    "kanji": "明るい",
+    "meaning": "밝다",
+    "example": "かのじょはあかるいです。",
+    "example_ko": "그녀는 밝습니다."
+  },
+  {
+    "kana": "かしこい",
+    "kanji": "賢い",
+    "meaning": "똑똑하다",
+    "example": "このこどもはかしこいです。",
+    "example_ko": "이 아이는 똑똑합니다."
+  },
+  {
+    "kana": "わかい",
+    "kanji": "若い",
+    "meaning": "젊다",
+    "example": "せんせいはわかいです。",
+    "example_ko": "선생님은 젊습니다."
+  },
+  {
+    "kana": "ひつよう",
+    "kanji": "必要",
+    "meaning": "필요함",
+    "example": "おかねがひつようです。",
+    "example_ko": "돈이 필요합니다."
+  },
+  {
+    "kana": "できる",
+    "kanji": "出来る",
+    "meaning": "할 수 있다",
+    "example": "にほんごができます。",
+    "example_ko": "일본어를 할 수 있습니다."
+  },
+  {
+    "kana": "つかれる",
+    "kanji": "疲れる",
+    "meaning": "피곤하다",
+    "example": "きょうはとてもつかれました。",
+    "example_ko": "오늘은 아주 피곤했습니다."
+  },
+  {
+    "kana": "やすむ",
+    "kanji": "休む",
+    "meaning": "쉬다",
+    "example": "すこしやすみましょう。",
+    "example_ko": "조금 쉽시다."
+  },
+  {
+    "kana": "はたらく",
+    "kanji": "働く",
+    "meaning": "일하다",
+    "example": "ちちはとうきょうではたらきます。",
+    "example_ko": "아버지는 도쿄에서 일합니다."
+  },
+  {
+    "kana": "おす",
+    "kanji": "押す",
+    "meaning": "누르다",
+    "example": "このボタンをおしてください。",
+    "example_ko": "이 버튼을 눌러 주세요."
+  },
+  {
+    "kana": "ひく",
+    "kanji": "引く",
+    "meaning": "당기다",
+    "example": "ドアをひいてください。",
+    "example_ko": "문을 당겨 주세요."
+  },
+  {
+    "kana": "もつ",
+    "kanji": "持つ",
+    "meaning": "들다·가지다",
+    "example": "にもつをもってください。",
+    "example_ko": "짐을 들어 주세요."
+  },
+  {
+    "kana": "すてる",
+    "kanji": "捨てる",
+    "meaning": "버리다",
+    "example": "ごみをすてないでください。",
+    "example_ko": "쓰레기를 버리지 마세요."
+  },
+  {
+    "kana": "なおす",
+    "kanji": "直す",
+    "meaning": "고치다",
+    "example": "とけいをなおしました。",
+    "example_ko": "시계를 고쳤습니다."
+  },
+  {
+    "kana": "あげる",
+    "kanji": "上げる",
+    "meaning": "주다",
+    "example": "ともだちにほんをあげます。",
+    "example_ko": "친구에게 책을 줍니다."
+  },
+  {
+    "kana": "もらう",
+    "kanji": "貰う",
+    "meaning": "받다",
+    "example": "プレゼントをもらいました。",
+    "example_ko": "선물을 받았습니다."
+  },
+  {
+    "kana": "おくる",
+    "kanji": "送る",
+    "meaning": "보내다",
+    "example": "てがみをおくります。",
+    "example_ko": "편지를 보냅니다."
+  },
+  {
+    "kana": "みせる",
+    "kanji": "見せる",
+    "meaning": "보여 주다",
+    "example": "しゃしんをみせてください。",
+    "example_ko": "사진을 보여 주세요."
+  },
+  {
+    "kana": "かす",
+    "kanji": "貸す",
+    "meaning": "빌려주다",
+    "example": "かさをかしてください。",
+    "example_ko": "우산을 빌려 주세요."
+  },
+  {
+    "kana": "おおい",
+    "kanji": "多い",
+    "meaning": "많다",
+    "example": "きょうはきゃくがおおいです。",
+    "example_ko": "오늘은 손님이 많습니다."
+  },
+  {
+    "kana": "すくない",
+    "kanji": "少ない",
+    "meaning": "적다",
+    "example": "きょうはひとがすくないです。",
+    "example_ko": "오늘은 사람이 적습니다."
+  },
+  {
+    "kana": "はやい",
+    "kanji": "速い",
+    "meaning": "빠르다",
+    "example": "このくるまははやいです。",
+    "example_ko": "이 차는 빠릅니다."
+  },
+  {
+    "kana": "おそい",
+    "kanji": "遅い",
+    "meaning": "느리다·늦다",
+    "example": "このバスはおそいです。",
+    "example_ko": "이 버스는 느립니다."
+  },
+  {
+    "kana": "ひろい",
+    "kanji": "広い",
+    "meaning": "넓다",
+    "example": "このへやはひろいです。",
+    "example_ko": "이 방은 넓습니다."
+  },
+  {
+    "kana": "せまい",
+    "kanji": "狭い",
+    "meaning": "좁다",
+    "example": "このみちはせまいです。",
+    "example_ko": "이 길은 좁습니다."
+  },
+  {
+    "kana": "ふかい",
+    "kanji": "深い",
+    "meaning": "깊다",
+    "example": "このみずうみはふかいです。",
+    "example_ko": "이 호수는 깊습니다."
+  },
+  {
+    "kana": "あさい",
+    "kanji": "浅い",
+    "meaning": "얕다",
+    "example": "このかわはあさいです。",
+    "example_ko": "이 강은 얕습니다."
+  },
+  {
+    "kana": "おもい",
+    "kanji": "重い",
+    "meaning": "무겁다",
+    "example": "このにもつはおもいです。",
+    "example_ko": "이 짐은 무겁습니다."
+  },
+  {
+    "kana": "かるい",
+    "kanji": "軽い",
+    "meaning": "가볍다",
+    "example": "このかばんはかるいです。",
+    "example_ko": "이 가방은 가볍습니다."
+  },
+  {
+    "kana": "だいじょうぶ",
+    "kanji": "大丈夫",
+    "meaning": "괜찮음",
+    "example": "ひとりでだいじょうぶです。",
+    "example_ko": "혼자서 괜찮습니다."
+  },
+  {
+    "kana": "もちろん",
+    "kanji": "",
+    "meaning": "물론",
+    "example": "もちろんいいですよ。",
+    "example_ko": "물론 괜찮아요."
+  },
+  {
+    "kana": "たぶん",
+    "kanji": "多分",
+    "meaning": "아마",
+    "example": "あしたはたぶんあめです。",
+    "example_ko": "내일은 아마 비입니다."
+  },
+  {
+    "kana": "ほんとう",
+    "kanji": "本当",
+    "meaning": "정말·진실",
+    "example": "それはほんとうですか。",
+    "example_ko": "그것은 정말입니까?"
+  },
+  {
+    "kana": "おつかれさま",
+    "kanji": "お疲れ様",
+    "meaning": "수고 많으셨어요",
+    "example": "おつかれさまでした。",
+    "example_ko": "수고하셨습니다."
+  }
+]
