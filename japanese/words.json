@@ -1,53 +1,53 @@
 {
   "title": "오늘의 일본어",
-  "date": "12월 27일 일요일",
-  "day": 1,
+  "date": "12월 28일 월요일",
+  "day": 2,
   "words": [
     {
-      "kana": "たべる",
-      "kanji": "食べる",
-      "meaning": "먹다",
-      "example": "あさごはんをたべます。",
-      "example_ko": "아침밥을 먹습니다.",
-      "reading_ko": "타베루",
-      "example_reading_ko": "아사고한오 타베마스."
+      "kana": "かく",
+      "kanji": "書く",
+      "meaning": "쓰다",
+      "example": "てがみをかきます。",
+      "example_ko": "편지를 씁니다.",
+      "reading_ko": "카쿠",
+      "example_reading_ko": "테가미오 카키마스."
     },
     {
-      "kana": "のむ",
-      "kanji": "飲む",
-      "meaning": "마시다",
-      "example": "まいにちみずをのみます。",
-      "example_ko": "매일 물을 마십니다.",
-      "reading_ko": "노무",
-      "example_reading_ko": "마이니치 미즈오 노미마스."
+      "kana": "よむ",
+      "kanji": "読む",
+      "meaning": "읽다",
+      "example": "まいにちほんをよみます。",
+      "example_ko": "매일 책을 읽습니다.",
+      "reading_ko": "요무",
+      "example_reading_ko": "마이니치 혼오 요미마스."
     },
     {
-      "kana": "みる",
-      "kanji": "見る",
-      "meaning": "보다",
-      "example": "あしたはえいがをみます。",
-      "example_ko": "내일은 영화를 봅니다.",
-      "reading_ko": "미루",
-      "example_reading_ko": "아시타와 에이가오 미마스."
+      "kana": "いく",
+      "kanji": "行く",
+      "meaning": "가다",
+      "example": "がっこうへいきます。",
+      "example_ko": "학교에 갑니다.",
+      "reading_ko": "이쿠",
+      "example_reading_ko": "각코오에 이키마스."
     },
     {
-      "kana": "きく",
-      "kanji": "聞く",
-      "meaning": "듣다",
-      "example": "おんがくをききます。",
-      "example_ko": "음악을 듣습니다.",
-      "reading_ko": "키쿠",
-      "example_reading_ko": "온가쿠오 키키마스."
+      "kana": "くる",
+      "kanji": "来る",
+      "meaning": "오다",
+      "example": "ともだちがうちにきます。",
+      "example_ko": "친구가 우리 집에 옵니다.",
+      "reading_ko": "쿠루",
+      "example_reading_ko": "토모다치가 우치니 키마스."
     },
     {
-      "kana": "はなす",
-      "kanji": "話す",
-      "meaning": "말하다",
-      "example": "にほんごではなします。",
-      "example_ko": "일본어로 말합니다.",
-      "reading_ko": "하나스",
-      "example_reading_ko": "니혼고데 하나시마스."
+      "kana": "かえる",
+      "kanji": "帰る",
+      "meaning": "돌아가다",
+      "example": "ろくじにいえへかえります。",
+      "example_ko": "6시에 집에 돌아갑니다.",
+      "reading_ko": "카에루",
+      "example_reading_ko": "로쿠지니 이에에 카에리마스."
     }
   ],
-  "updated": "12:40"
+  "updated": "06:49"
 }
