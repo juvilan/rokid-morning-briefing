@@ -1,0 +1,43 @@
+{
+  "title": "오늘의 일본어",
+  "date": "12월 27일 일요일",
+  "day": 1,
+  "words": [
+    {
+      "kana": "たべる",
+      "kanji": "食べる",
+      "meaning": "먹다",
+      "example": "あさごはんをたべます。",
+      "example_ko": "아침밥을 먹습니다."
+    },
+    {
+      "kana": "のむ",
+      "kanji": "飲む",
+      "meaning": "마시다",
+      "example": "まいにちみずをのみます。",
+      "example_ko": "매일 물을 마십니다."
+    },
+    {
+      "kana": "みる",
+      "kanji": "見る",
+      "meaning": "보다",
+      "example": "あしたはえいがをみます。",
+      "example_ko": "내일은 영화를 봅니다."
+    },
+    {
+      "kana": "きく",
+      "kanji": "聞く",
+      "meaning": "듣다",
+      "example": "おんがくをききます。",
+      "example_ko": "음악을 듣습니다."
+    },
+    {
+      "kana": "はなす",
+      "kanji": "話す",
+      "meaning": "말하다",
+      "example": "にほんごではなします。",
+      "example_ko": "일본어로 말합니다."
+    }
+  ],
+  "updated": "09:16"
+}
