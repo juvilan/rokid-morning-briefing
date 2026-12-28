@@ -1,53 +1,53 @@
 {
   "title": "오늘의 일본어",
-  "date": "12월 28일 월요일",
-  "day": 2,
+  "date": "12월 29일 화요일",
+  "day": 3,
   "words": [
     {
-      "kana": "かく",
-      "kanji": "書く",
-      "meaning": "쓰다",
-      "example": "てがみをかきます。",
-      "example_ko": "편지를 씁니다.",
-      "reading_ko": "카쿠",
-      "example_reading_ko": "테가미오 카키마스."
+      "kana": "する",
+      "kanji": "",
+      "meaning": "하다",
+      "example": "べんきょうをします。",
+      "example_ko": "공부를 합니다.",
+      "reading_ko": "스루",
+      "example_reading_ko": "벤쿄오오 시마스."
     },
     {
-      "kana": "よむ",
-      "kanji": "読む",
-      "meaning": "읽다",
-      "example": "まいにちほんをよみます。",
-      "example_ko": "매일 책을 읽습니다.",
-      "reading_ko": "요무",
-      "example_reading_ko": "마이니치 혼오 요미마스."
+      "kana": "ある",
+      "kanji": "",
+      "meaning": "있다 (사물)",
+      "example": "つくえのうえにほんがあります。",
+      "example_ko": "책상 위에 책이 있습니다.",
+      "reading_ko": "아루",
+      "example_reading_ko": "츠쿠에노 우에니 혼가 아리마스."
     },
     {
-      "kana": "いく",
-      "kanji": "行く",
-      "meaning": "가다",
-      "example": "がっこうへいきます。",
-      "example_ko": "학교에 갑니다.",
-      "reading_ko": "이쿠",
-      "example_reading_ko": "각코오에 이키마스."
+      "kana": "いる",
+      "kanji": "",
+      "meaning": "있다 (사람·동물)",
+      "example": "へやにねこがいます。",
+      "example_ko": "방에 고양이가 있습니다.",
+      "reading_ko": "이루",
+      "example_reading_ko": "헤야니 네코가 이마스."
     },
     {
-      "kana": "くる",
-      "kanji": "来る",
-      "meaning": "오다",
-      "example": "ともだちがうちにきます。",
-      "example_ko": "친구가 우리 집에 옵니다.",
-      "reading_ko": "쿠루",
-      "example_reading_ko": "토모다치가 우치니 키마스."
+      "kana": "ねる",
+      "kanji": "寝る",
+      "meaning": "자다",
+      "example": "よるじゅうじにねます。",
+      "example_ko": "밤 10시에 잡니다.",
+      "reading_ko": "네루",
+      "example_reading_ko": "요루 주우지니 네마스."
     },
     {
-      "kana": "かえる",
-      "kanji": "帰る",
-      "meaning": "돌아가다",
-      "example": "ろくじにいえへかえります。",
-      "example_ko": "6시에 집에 돌아갑니다.",
-      "reading_ko": "카에루",
-      "example_reading_ko": "로쿠지니 이에에 카에리마스."
+      "kana": "おきる",
+      "kanji": "起きる",
+      "meaning": "일어나다",
+      "example": "あさろくじにおきます。",
+      "example_ko": "아침 6시에 일어납니다.",
+      "reading_ko": "오키루",
+      "example_reading_ko": "아사 로쿠지니 오키마스."
     }
   ],
-  "updated": "06:49"
+  "updated": "06:45"
 }
