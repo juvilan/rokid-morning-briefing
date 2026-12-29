@@ -1,53 +1,53 @@
 {
   "title": "오늘의 일본어",
-  "date": "12월 29일 화요일",
-  "day": 3,
+  "date": "12월 30일 수요일",
+  "day": 4,
   "words": [
     {
-      "kana": "する",
+      "kana": "おはよう",
       "kanji": "",
-      "meaning": "하다",
-      "example": "べんきょうをします。",
-      "example_ko": "공부를 합니다.",
-      "reading_ko": "스루",
-      "example_reading_ko": "벤쿄오오 시마스."
+      "meaning": "좋은 아침 (아침 인사)",
+      "example": "せんせい、おはようございます。",
+      "example_ko": "선생님, 안녕하세요.",
+      "reading_ko": "오하요오",
+      "example_reading_ko": "센세이, 오하요오 고자이마스."
     },
     {
-      "kana": "ある",
+      "kana": "こんにちは",
       "kanji": "",
-      "meaning": "있다 (사물)",
-      "example": "つくえのうえにほんがあります。",
-      "example_ko": "책상 위에 책이 있습니다.",
-      "reading_ko": "아루",
-      "example_reading_ko": "츠쿠에노 우에니 혼가 아리마스."
+      "meaning": "안녕하세요 (낮 인사)",
+      "example": "こんにちは、おげんきですか。",
+      "example_ko": "안녕하세요, 잘 지내세요?",
+      "reading_ko": "곤니치와",
+      "example_reading_ko": "곤니치와, 오겐키데스카."
     },
     {
-      "kana": "いる",
+      "kana": "こんばんは",
       "kanji": "",
-      "meaning": "있다 (사람·동물)",
-      "example": "へやにねこがいます。",
-      "example_ko": "방에 고양이가 있습니다.",
-      "reading_ko": "이루",
-      "example_reading_ko": "헤야니 네코가 이마스."
+      "meaning": "안녕하세요 (저녁 인사)",
+      "example": "こんばんは、おつかれさまです。",
+      "example_ko": "안녕하세요, 수고하셨어요.",
+      "reading_ko": "곤방와",
+      "example_reading_ko": "곤방와, 오츠카레사마데스."
     },
     {
-      "kana": "ねる",
-      "kanji": "寝る",
-      "meaning": "자다",
-      "example": "よるじゅうじにねます。",
-      "example_ko": "밤 10시에 잡니다.",
-      "reading_ko": "네루",
-      "example_reading_ko": "요루 주우지니 네마스."
+      "kana": "ありがとう",
+      "kanji": "",
+      "meaning": "고마워",
+      "example": "てつだってくれてありがとう。",
+      "example_ko": "도와줘서 고마워.",
+      "reading_ko": "아리가토오",
+      "example_reading_ko": "테츠닷테 쿠레테 아리가토오."
     },
     {
-      "kana": "おきる",
-      "kanji": "起きる",
-      "meaning": "일어나다",
-      "example": "あさろくじにおきます。",
-      "example_ko": "아침 6시에 일어납니다.",
-      "reading_ko": "오키루",
-      "example_reading_ko": "아사 로쿠지니 오키마스."
+      "kana": "すみません",
+      "kanji": "",
+      "meaning": "죄송합니다·실례합니다",
+      "example": "すみません、みずをください。",
+      "example_ko": "실례합니다, 물 주세요.",
+      "reading_ko": "스미마센",
+      "example_reading_ko": "스미마센, 미즈오 쿠다사이."
     }
   ],
-  "updated": "06:45"
+  "updated": "06:50"
 }
