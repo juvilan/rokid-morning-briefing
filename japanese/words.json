@@ -1,53 +1,53 @@
 {
   "title": "오늘의 일본어",
-  "date": "12월 30일 수요일",
-  "day": 4,
+  "date": "12월 31일 목요일",
+  "day": 5,
   "words": [
     {
-      "kana": "おはよう",
-      "kanji": "",
-      "meaning": "좋은 아침 (아침 인사)",
-      "example": "せんせい、おはようございます。",
-      "example_ko": "선생님, 안녕하세요.",
-      "reading_ko": "오하요오",
-      "example_reading_ko": "센세이, 오하요오 고자이마스."
+      "kana": "いち",
+      "kanji": "一",
+      "meaning": "하나",
+      "example": "いちじにひるごはんをたべます。",
+      "example_ko": "1시에 점심을 먹습니다.",
+      "reading_ko": "이치",
+      "example_reading_ko": "이치지니 히루고한오 타베마스."
     },
     {
-      "kana": "こんにちは",
-      "kanji": "",
-      "meaning": "안녕하세요 (낮 인사)",
-      "example": "こんにちは、おげんきですか。",
-      "example_ko": "안녕하세요, 잘 지내세요?",
-      "reading_ko": "곤니치와",
-      "example_reading_ko": "곤니치와, 오겐키데스카."
+      "kana": "に",
+      "kanji": "二",
+      "meaning": "둘",
+      "example": "にじにでかけます。",
+      "example_ko": "2시에 나갑니다.",
+      "reading_ko": "니",
+      "example_reading_ko": "니지니 데카케마스."
     },
     {
-      "kana": "こんばんは",
-      "kanji": "",
-      "meaning": "안녕하세요 (저녁 인사)",
-      "example": "こんばんは、おつかれさまです。",
-      "example_ko": "안녕하세요, 수고하셨어요.",
-      "reading_ko": "곤방와",
-      "example_reading_ko": "곤방와, 오츠카레사마데스."
+      "kana": "さん",
+      "kanji": "三",
+      "meaning": "셋",
+      "example": "さんにんでいきます。",
+      "example_ko": "세 명이서 갑니다.",
+      "reading_ko": "산",
+      "example_reading_ko": "산닌데 이키마스."
     },
     {
-      "kana": "ありがとう",
-      "kanji": "",
-      "meaning": "고마워",
-      "example": "てつだってくれてありがとう。",
-      "example_ko": "도와줘서 고마워.",
-      "reading_ko": "아리가토오",
-      "example_reading_ko": "테츠닷테 쿠레테 아리가토오."
+      "kana": "よん",
+      "kanji": "四",
+      "meaning": "넷",
+      "example": "ほんをよんさつかいます。",
+      "example_ko": "책을 네 권 삽니다.",
+      "reading_ko": "욘",
+      "example_reading_ko": "혼오 욘사츠 카이마스."
     },
     {
-      "kana": "すみません",
-      "kanji": "",
-      "meaning": "죄송합니다·실례합니다",
-      "example": "すみません、みずをください。",
-      "example_ko": "실례합니다, 물 주세요.",
-      "reading_ko": "스미마센",
-      "example_reading_ko": "스미마센, 미즈오 쿠다사이."
+      "kana": "ご",
+      "kanji": "五",
+      "meaning": "다섯",
+      "example": "ごにんでいきます。",
+      "example_ko": "다섯 명이서 갑니다.",
+      "reading_ko": "고",
+      "example_reading_ko": "고닌데 이키마스."
     }
   ],
-  "updated": "06:50"
+  "updated": "06:48"
 }
