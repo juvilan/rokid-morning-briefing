@@ -1,53 +1,53 @@
 {
   "title": "오늘의 일본어",
-  "date": "12월 31일 목요일",
-  "day": 5,
+  "date": "1월 1일 금요일",
+  "day": 6,
   "words": [
     {
-      "kana": "いち",
-      "kanji": "一",
-      "meaning": "하나",
-      "example": "いちじにひるごはんをたべます。",
-      "example_ko": "1시에 점심을 먹습니다.",
-      "reading_ko": "이치",
-      "example_reading_ko": "이치지니 히루고한오 타베마스."
+      "kana": "ろく",
+      "kanji": "六",
+      "meaning": "여섯",
+      "example": "ろくじにいえをでます。",
+      "example_ko": "6시에 집을 나옵니다.",
+      "reading_ko": "로쿠",
+      "example_reading_ko": "로쿠지니 이에오 데마스."
     },
     {
-      "kana": "に",
-      "kanji": "二",
-      "meaning": "둘",
-      "example": "にじにでかけます。",
-      "example_ko": "2시에 나갑니다.",
-      "reading_ko": "니",
-      "example_reading_ko": "니지니 데카케마스."
+      "kana": "なな",
+      "kanji": "七",
+      "meaning": "일곱",
+      "example": "りんごをななつかいました。",
+      "example_ko": "사과를 일곱 개 샀습니다.",
+      "reading_ko": "나나",
+      "example_reading_ko": "링고오 나나츠 카이마시타."
     },
     {
-      "kana": "さん",
-      "kanji": "三",
-      "meaning": "셋",
-      "example": "さんにんでいきます。",
-      "example_ko": "세 명이서 갑니다.",
-      "reading_ko": "산",
-      "example_reading_ko": "산닌데 이키마스."
+      "kana": "はち",
+      "kanji": "八",
+      "meaning": "여덟",
+      "example": "はちじにはじまります。",
+      "example_ko": "8시에 시작합니다.",
+      "reading_ko": "하치",
+      "example_reading_ko": "하치지니 하지마리마스."
     },
     {
-      "kana": "よん",
-      "kanji": "四",
-      "meaning": "넷",
-      "example": "ほんをよんさつかいます。",
-      "example_ko": "책을 네 권 삽니다.",
-      "reading_ko": "욘",
-      "example_reading_ko": "혼오 욘사츠 카이마스."
+      "kana": "きゅう",
+      "kanji": "九",
+      "meaning": "아홉",
+      "example": "きゅうがつはすずしいです。",
+      "example_ko": "9월은 시원합니다.",
+      "reading_ko": "큐우",
+      "example_reading_ko": "큐우가츠와 스즈시이데스."
     },
     {
-      "kana": "ご",
-      "kanji": "五",
-      "meaning": "다섯",
-      "example": "ごにんでいきます。",
-      "example_ko": "다섯 명이서 갑니다.",
-      "reading_ko": "고",
-      "example_reading_ko": "고닌데 이키마스."
+      "kana": "じゅう",
+      "kanji": "十",
+      "meaning": "열",
+      "example": "じゅうふんあるきます。",
+      "example_ko": "10분 걷습니다.",
+      "reading_ko": "주우",
+      "example_reading_ko": "주우훈 아루키마스."
     }
   ],
-  "updated": "06:48"
+  "updated": "06:47"
 }
