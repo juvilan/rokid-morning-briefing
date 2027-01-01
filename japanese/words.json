@@ -1,53 +1,53 @@
 {
   "title": "오늘의 일본어",
-  "date": "1월 1일 금요일",
-  "day": 6,
+  "date": "1월 2일 토요일",
+  "day": 7,
   "words": [
     {
-      "kana": "ろく",
-      "kanji": "六",
-      "meaning": "여섯",
-      "example": "ろくじにいえをでます。",
-      "example_ko": "6시에 집을 나옵니다.",
-      "reading_ko": "로쿠",
-      "example_reading_ko": "로쿠지니 이에오 데마스."
+      "kana": "じかん",
+      "kanji": "時間",
+      "meaning": "시간",
+      "example": "きょうはじかんがありません。",
+      "example_ko": "오늘은 시간이 없습니다.",
+      "reading_ko": "지칸",
+      "example_reading_ko": "쿄오와 지칸가 아리마센."
     },
     {
-      "kana": "なな",
-      "kanji": "七",
-      "meaning": "일곱",
-      "example": "りんごをななつかいました。",
-      "example_ko": "사과를 일곱 개 샀습니다.",
-      "reading_ko": "나나",
-      "example_reading_ko": "링고오 나나츠 카이마시타."
+      "kana": "いま",
+      "kanji": "今",
+      "meaning": "지금",
+      "example": "いますぐいきます。",
+      "example_ko": "지금 바로 갑니다.",
+      "reading_ko": "이마",
+      "example_reading_ko": "이마스구 이키마스."
     },
     {
-      "kana": "はち",
-      "kanji": "八",
-      "meaning": "여덟",
-      "example": "はちじにはじまります。",
-      "example_ko": "8시에 시작합니다.",
-      "reading_ko": "하치",
-      "example_reading_ko": "하치지니 하지마리마스."
+      "kana": "あさ",
+      "kanji": "朝",
+      "meaning": "아침",
+      "example": "あさはよるよりすずしいです。",
+      "example_ko": "아침은 밤보다 시원합니다.",
+      "reading_ko": "아사",
+      "example_reading_ko": "아사와 요루요리 스즈시이데스."
     },
     {
-      "kana": "きゅう",
-      "kanji": "九",
-      "meaning": "아홉",
-      "example": "きゅうがつはすずしいです。",
-      "example_ko": "9월은 시원합니다.",
-      "reading_ko": "큐우",
-      "example_reading_ko": "큐우가츠와 스즈시이데스."
+      "kana": "よる",
+      "kanji": "夜",
+      "meaning": "밤",
+      "example": "よるははやくねます。",
+      "example_ko": "밤에는 일찍 잡니다.",
+      "reading_ko": "요루",
+      "example_reading_ko": "요루와 하야쿠 네마스."
     },
     {
-      "kana": "じゅう",
-      "kanji": "十",
-      "meaning": "열",
-      "example": "じゅうふんあるきます。",
-      "example_ko": "10분 걷습니다.",
-      "reading_ko": "주우",
-      "example_reading_ko": "주우훈 아루키마스."
+      "kana": "きょう",
+      "kanji": "今日",
+      "meaning": "오늘",
+      "example": "きょうはいいてんきですね。",
+      "example_ko": "오늘은 날씨가 좋네요.",
+      "reading_ko": "쿄오",
+      "example_reading_ko": "쿄오와 이이 텐키데스네."
     }
   ],
-  "updated": "06:47"
+  "updated": "06:43"
 }
